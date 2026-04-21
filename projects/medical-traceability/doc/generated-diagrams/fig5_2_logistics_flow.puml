@@ -1,0 +1,24 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam activity {
+  BackgroundColor #F8FBFF
+  BorderColor #4A6FA5
+  DiamondBackgroundColor #FFF4D6
+  DiamondBorderColor #C28A00
+  StartColor #4A6FA5
+  EndColor #4A6FA5
+}
+start
+:Logistics user login;
+:View pending delivery batch;
+:Accept transport task;
+:Upload vehicle and departure data;
+:Compute logistics hash;
+:Write hash to blockchain;
+:Update in-transit temperature and humidity;
+:Upload arrival confirmation;
+:Update batch status to\n"In Transit";
+stop
+@enduml

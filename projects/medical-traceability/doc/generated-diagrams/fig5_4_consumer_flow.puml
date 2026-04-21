@@ -1,0 +1,26 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam activity {
+  BackgroundColor #F8FBFF
+  BorderColor #4A6FA5
+  DiamondBackgroundColor #FFF4D6
+  DiamondBorderColor #C28A00
+  StartColor #4A6FA5
+  EndColor #4A6FA5
+}
+start
+:Consumer scans QR code\nor enters batch number;
+:System queries trace data;
+:Load production / logistics / retail timeline;
+:Read on-chain hash record;
+:Compare chain and database hash;
+if (Verification passed?) then (Yes)
+  :Display trusted product info;
+  :Proceed to purchase and\nview history orders;
+else (No)
+  :Show warning and abnormal record;
+endif
+stop
+@enduml

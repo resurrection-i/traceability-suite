@@ -1,0 +1,27 @@
+{
+  "name": "food-traceability-frontend",
+  "version": "1.0.0",
+  "description": "基于区块链的烘焙食品安全轻溯源系统 - 前端",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.1.0",
+    "axios": "^1.5.0",
+    "echarts": "^5.6.0",
+    "element-plus": "^2.4.0",
+    "ethers": "^6.7.1",
+    "pinia": "^2.1.6",
+    "qrcode.vue": "^3.4.1",
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.3.4",
+    "sass": "^1.66.1",
+    "vite": "^4.4.9"
+  }
+}

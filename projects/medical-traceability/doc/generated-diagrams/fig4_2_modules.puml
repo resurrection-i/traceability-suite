@@ -1,0 +1,44 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam roundCorner 10
+skinparam packageStyle rectangle
+skinparam rectangle {
+  BackgroundColor #F8FBFF
+  BorderColor #4A6FA5
+}
+top to bottom direction
+
+rectangle "Blockchain Food Traceability System" as SYS {
+  rectangle "Frontend Modules" as FE {
+    rectangle "Login / Register" as F1
+    rectangle "Batch Management" as F2
+    rectangle "Trace Upload" as F3
+    rectangle "Trace Query" as F4
+    rectangle "Data Verification" as F5
+    rectangle "QR Code Trace" as F6
+  }
+
+  rectangle "Backend Modules" as BE {
+    rectangle "Routes" as B1
+    rectangle "Controllers" as B2
+    rectangle "Services" as B3
+    rectangle "Utils" as B4
+    rectangle "Blockchain Adapter" as B5
+    rectangle "Database Adapter" as B6
+  }
+}
+
+F1 --> B1
+F2 --> B1
+F3 --> B1
+F4 --> B1
+F5 --> B1
+F6 --> B1
+B1 --> B2
+B2 --> B3
+B3 --> B4
+B3 --> B5
+B3 --> B6
+@enduml

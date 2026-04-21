@@ -1,0 +1,57 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam roundCorner 12
+skinparam packageStyle rectangle
+skinparam componentStyle rectangle
+skinparam ArrowColor #2F5597
+skinparam ArrowThickness 1.2
+skinparam packageBorderColor #7F8FA6
+skinparam packageBackgroundColor #F7FAFF
+skinparam componentBorderColor #4A6FA5
+skinparam componentBackgroundColor #EAF2FF
+left to right direction
+
+actor Admin
+actor Producer
+actor Logistics
+actor Retailer
+actor Consumer
+
+package "Web Presentation Layer" {
+  component "Vue.js Frontend" as FE
+  component "QR Trace Page" as QR
+}
+
+package "Business Logic Layer" {
+  component "Express API" as API
+  component "Auth & Role Control" as AUTH
+  component "Batch Service" as BATCH
+  component "Trace Service" as TRACE
+  component "Hash Verify Service" as VERIFY
+}
+
+package "Data Storage Layer" {
+  database "MySQL" as DB
+  component "Ethereum Smart Contract" as BC
+}
+
+Admin --> FE
+Producer --> FE
+Logistics --> FE
+Retailer --> FE
+Consumer --> QR
+QR --> API
+FE --> API
+API --> AUTH
+API --> BATCH
+API --> TRACE
+API --> VERIFY
+BATCH --> DB
+TRACE --> DB
+VERIFY --> DB
+BATCH --> BC
+TRACE --> BC
+VERIFY --> BC
+@enduml

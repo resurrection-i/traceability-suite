@@ -1,0 +1,25 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam activity {
+  BackgroundColor #F8FBFF
+  BorderColor #4A6FA5
+  DiamondBackgroundColor #FFF4D6
+  DiamondBorderColor #C28A00
+  StartColor #4A6FA5
+  EndColor #4A6FA5
+}
+start
+:Producer login;
+:Create new batch;
+:Fill product basic info;
+:Call smart contract\ncreate batch record;
+:Generate trace QR code;
+:Upload production data;
+:Compute SHA-256 hash;
+:Store hash on chain;
+:Save detailed data in MySQL;
+:Update batch status to\n"In Production";
+stop
+@enduml

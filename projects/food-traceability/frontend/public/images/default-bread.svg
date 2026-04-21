@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200">
+  <rect width="300" height="200" fill="#F5E6D3"/>
+  <text x="150" y="90" font-size="48" text-anchor="middle" fill="#8B4513">🍞</text>
+  <text x="150" y="130" font-size="20" text-anchor="middle" fill="#666">全麦面包</text>
+</svg>

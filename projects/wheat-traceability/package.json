@@ -1,0 +1,17 @@
+{
+  "name": "wheat-traceability-project",
+  "version": "1.0.0",
+  "description": "Blockchain-based wheat traceability system",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev:contracts": "cd contracts && npx hardhat node",
+    "dev:ganache": "cd contracts && npx hardhat run scripts/deploy.js --network ganache",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "deploy:local": "cd contracts && npx hardhat run scripts/deploy.js --network localhost",
+    "test": "cd contracts && npx hardhat test"
+  },
+  "keywords": ["blockchain", "wheat", "traceability", "ipfs", "ethereum"],
+  "author": "",
+  "license": "MIT"
+}

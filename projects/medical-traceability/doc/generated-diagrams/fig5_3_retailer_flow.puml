@@ -1,0 +1,23 @@
+@startuml
+skinparam backgroundColor white
+skinparam defaultFontName Arial
+skinparam shadowing false
+skinparam activity {
+  BackgroundColor #F8FBFF
+  BorderColor #4A6FA5
+  DiamondBackgroundColor #FFF4D6
+  DiamondBorderColor #C28A00
+  StartColor #4A6FA5
+  EndColor #4A6FA5
+}
+start
+:Retailer login;
+:View pending receipt list;
+:Confirm goods receipt;
+:Upload retail data\n(shelf, price, storage);
+:Compute retail hash;
+:Store hash on chain;
+:Save detail record in database;
+:Update batch status to\n"On Sale";
+stop
+@enduml

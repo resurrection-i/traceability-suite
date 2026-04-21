@@ -1,0 +1,57 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+*.swp
+*.swo
+*.tsbuildinfo
+
+# Node
+node_modules/
+dist/
+build/
+.next/
+out/
+
+# Hardhat / blockchain
+artifacts/
+cache/
+typechain-types/
+coverage/
+coverage.json
+deployments/
+
+# Local runtime
+logs/
+uploads/
+public/qrcodes/
+
+# Env files
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Nested project ignores
+**/node_modules/
+**/artifacts/
+**/cache/
+**/.next/
+**/logs/
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.local.example
+
+# Generated / local docs
+*.db
+*.sqlite
+*.sqlite3
+backend_dev.err.log
+backend_dev.log
+frontend_dev.err.log
+frontend_dev.log
+backend_error.txt
+cloudflared.log

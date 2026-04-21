@@ -1,0 +1,16 @@
+{
+  "name": "medical-blockchain-project",
+  "version": "1.0.0",
+  "description": "Decentralized Medical Record Management System",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev:contracts": "cd contracts && npx hardhat node",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "deploy:local": "cd contracts && npx hardhat run scripts/deploy.js --network localhost",
+    "test": "cd contracts && npx hardhat test"
+  },
+  "keywords": ["blockchain", "medical", "ipfs", "ethereum"],
+  "author": "",
+  "license": "MIT"
+}
