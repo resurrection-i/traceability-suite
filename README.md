@@ -12,13 +12,13 @@
 
 ![Traceability](https://img.shields.io/badge/Traceability-Specialized-1f2937?style=for-the-badge)
 ![Blockchain](https://img.shields.io/badge/Blockchain-Projects-0f766e?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Portfolio%20Ready-f59e0b?style=for-the-badge)
+![Portfolio](https://img.shields.io/badge/Direction-Longitudinal%20Practice-f59e0b?style=for-the-badge)
 
 </div>
 
 ---
 
-## 仓库定位
+## 专题定位
 
 这个仓库不是零散项目归档，而是围绕“**溯源系统**”这一条主线整理出的专题仓库。
 
@@ -38,9 +38,9 @@
 
 ---
 
-## 项目索引
+## 项目导航
 
-| 项目 | 场景 | 亮点 | 技术栈 |
+| 项目 | 场景 | 核心亮点 | 技术栈 |
 | --- | --- | --- | --- |
 | [`wheat-traceability`](projects/wheat-traceability) | 小麦 / 农产品批次溯源 | 种植户-加工方-监管方三角色、IPFS、链上批次追踪 | Solidity, Hardhat, Express, React |
 | [`food-traceability`](projects/food-traceability) | 食品安全轻溯源 | 链下存储 + 哈希上链、二维码追溯、环境监控 | Solidity, Hardhat, Node.js, MySQL |
@@ -48,30 +48,36 @@
 
 ---
 
+## 浏览顺序
+
+推荐按下面顺序浏览：
+
+### 1. wheat-traceability
+
+从最直观的农产品批次追踪切入，更容易快速理解溯源系统的业务闭环。
+
+### 2. food-traceability
+
+在轻溯源架构基础上扩展二维码追溯、环境监控和安全检查等能力。
+
+### 3. medical-traceability
+
+进一步引入授权、审计和隐私控制，体现更复杂的数据访问模型。
+
+---
+
 ## 为什么做成专题仓库
 
 相比把三个项目分散展示，专题仓库更容易说明一件事：
 
-> 我不是只做了几个相似的课程项目，而是在“溯源系统”这个方向上做了连续实践和场景迁移。
+> 这不是几个相似课程项目的简单堆叠，而是围绕同一技术方向进行的连续实践和场景迁移。
 
-这对简历和 GitHub 展示都更有帮助，因为它能体现：
+这样的展示方式更适合说明：
 
 - 方向持续性
 - 业务抽象能力
 - 场景迁移能力
-- 对区块链溯源主题的深入理解
-
----
-
-## 阅读建议
-
-推荐按下面顺序浏览：
-
-1. `wheat-traceability`
-2. `food-traceability`
-3. `medical-traceability`
-
-这个顺序更容易从“直观业务溯源”逐步过渡到“复杂授权与隐私控制”。
+- 对区块链溯源主题的持续深入
 
 ---
 
@@ -87,9 +93,8 @@ traceability-suite/
 
 ---
 
-## 简历表述参考
+## 后续计划
 
-如果把这个专题写进简历，可以这样概括：
-
-> 围绕小麦、食品安全、医疗数据等场景，持续开发多个区块链溯源系统，完成链上存证、链下存储、多角色流程管理、二维码查询、权限控制与审计追踪等核心能力的实践与迁移。
-
+- 为每个子项目补充截图或流程图
+- 继续统一项目 README 和展示风格
+- 逐步抽取共性模块，沉淀通用溯源脚手架

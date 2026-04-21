@@ -1,55 +1,85 @@
-# 农产品小麦溯源系统
+# 小麦溯源系统
 
-基于区块链、IPFS 和本地加密的小麦批次溯源项目，支持种植户、加工方和监管方三类角色。
+基于 **Solidity + Hardhat + Express + React + IPFS** 开发的小麦批次溯源项目，围绕种植、加工、监管三个角色构建基础业务流程。
 
-## 当前改造结果
+---
 
-- 业务语义已从医疗溯源切换为小麦批次溯源
-- 前端角色调整为种植户、加工方、监管方
-- 后端 MySQL 默认数据库已切换为 `wheat_trace`
-- 保留测试链能力，支持 Ganache 本地联调和 Sepolia 测试链
+## 项目简介
 
-## 快速启动
+这个项目主要聚焦农产品溯源场景，用区块链记录关键批次信息，用链下系统承载业务数据和查询流程，形成“链上存证 + 链下管理”的基本闭环。
 
-1. 安装依赖
+项目当前面向三个角色：
+
+- 种植户
+- 加工方
+- 监管方
+
+---
+
+## 核心功能
+
+- 小麦批次信息登记
+- 多角色流程协作
+- 链上记录关键溯源数据
+- IPFS 存储扩展数据
+- 溯源查询与批次追踪
+
+---
+
+## 技术栈
+
+| 层级 | 技术方案 |
+| --- | --- |
+| 智能合约 | Solidity |
+| 合约开发 | Hardhat |
+| 后端 | Node.js、Express |
+| 前端 | React、Vite |
+| 存储 | IPFS、MySQL |
+
+---
+
+## 项目结构
+
+```text
+wheat-traceability/
+|-- contracts/
+|-- backend/
+|-- frontend/
+|-- doc/
+|-- QUICK_START.md
+`-- README.md
+```
+
+---
+
+## 快速开始
+
+### 安装依赖
 
 ```bash
 npm run install:all
 ```
 
-2. 配置环境变量
-
-- `contracts/.env`：配置 `PRIVATE_KEY`、`SEPOLIA_RPC_URL`、可选 `GANACHE_RPC_URL`
-- `backend/.env`：配置 Pinata、Relayer、`DB_NAME=wheat_trace`
-- `frontend/.env`：配置 `VITE_CONTRACT_ADDRESS`、`VITE_BACKEND_URL`、`VITE_CHAIN_ID`
-
-3. 本地链与合约
+### 启动本地链与合约
 
 ```bash
 npm run dev:contracts
 npm run deploy:local
 ```
 
-如果你使用 Ganache，可运行：
-
-```bash
-cd contracts
-npm run deploy:ganache
-```
-
-4. 启动服务
+### 启动服务
 
 ```bash
 npm run dev:backend
 npm run dev:frontend
 ```
 
-## 目录说明
+---
 
-- `contracts/`：智能合约与部署脚本
-- `backend/`：Express API、IPFS 网关、Relayer、MySQL 缓存层
-- `frontend/`：React 前端界面
+## 项目特点
 
-## 数据库说明
+- 适合展示农产品场景下的批次溯源思路
+- 角色划分清晰，业务流转直观
+- 同时覆盖链上记录、链下查询与前端展示
+- 是整个专题中最适合作为入口浏览的项目
 
-项目默认连接 `wheat_trace`，不会再使用之前的医疗库 `medical_trace`。
